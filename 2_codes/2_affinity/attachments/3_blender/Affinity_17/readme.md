@@ -10,4 +10,4 @@ Step 3: Text Tool
 
 I used the Text Tool to add text, numbers, and labels to my drawings. It is useful for describing different parts of a drawing and providing additional information.
 
-Step 4: Dashed Line Style![](attachments/Screenshot%202026-11-21%20at%2010.49.04%20AM.png)![](attachments/Screenshot%202026-11-21%20at%2010.27.01%20AM.png)
+Step 4: Dashed Line Style![](attachments/Screenshot%202026-12-01%20at%2010.36.26%20AM.png)![](attachments/Screenshot%202026-12-01%20at%2010.20.00%20AM.png)
